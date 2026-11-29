@@ -691,6 +691,7 @@ Repo for all Leetcode problems solved
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/AyushSNair/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AyushSNair/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/AyushSNair/LeetCode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Shortest Path
@@ -712,6 +713,7 @@ Repo for all Leetcode problems solved
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/AyushSNair/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/AyushSNair/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AyushSNair/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/AyushSNair/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Number Theory
