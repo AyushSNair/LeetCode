@@ -79,6 +79,7 @@ Repo for all Leetcode problems solved
 | [1331-rank-transform-of-an-array](https://github.com/AyushSNair/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AyushSNair/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AyushSNair/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/AyushSNair/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1370-count-number-of-nice-subarrays](https://github.com/AyushSNair/LeetCode/tree/master/1370-count-number-of-nice-subarrays) |
 | [1386-cinema-seat-allocation](https://github.com/AyushSNair/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1390-four-divisors](https://github.com/AyushSNair/LeetCode/tree/master/1390-four-divisors) |
@@ -212,6 +213,7 @@ Repo for all Leetcode problems solved
 | [0966-binary-subarrays-with-sum](https://github.com/AyushSNair/LeetCode/tree/master/0966-binary-subarrays-with-sum) |
 | [1034-subarrays-with-k-different-integers](https://github.com/AyushSNair/LeetCode/tree/master/1034-subarrays-with-k-different-integers) |
 | [1331-rank-transform-of-an-array](https://github.com/AyushSNair/LeetCode/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/AyushSNair/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1370-count-number-of-nice-subarrays](https://github.com/AyushSNair/LeetCode/tree/master/1370-count-number-of-nice-subarrays) |
 | [1386-cinema-seat-allocation](https://github.com/AyushSNair/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1423-maximum-number-of-occurrences-of-a-substring](https://github.com/AyushSNair/LeetCode/tree/master/1423-maximum-number-of-occurrences-of-a-substring) |
@@ -553,6 +555,7 @@ Repo for all Leetcode problems solved
 | [0155-min-stack](https://github.com/AyushSNair/LeetCode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/AyushSNair/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AyushSNair/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/AyushSNair/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
