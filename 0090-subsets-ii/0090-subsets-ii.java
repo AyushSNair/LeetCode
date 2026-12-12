@@ -1,42 +1,42 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
-        Arrays.sort(nums);
-        ArrayList<Integer> ip = new ArrayList<>();
-
+        List<List<Integer>> wrapList = new ArrayList<>();
+        Set<List<Integer>> hset = new HashSet<List<Integer>>();
+        ArrayList<Integer> ip = new ArrayList<Integer>();
         for(int i = 0; i < nums.length; i++){
             ip.add(nums[i]);
         }
-        
-        ArrayList<Integer> op = new ArrayList<>();
+        ArrayList<Integer> op = new ArrayList<Integer>();
 
-        List<List<Integer>> result = new ArrayList<>();
+        solFunc(wrapList, hset, ip, op);
 
-        solutionFunc(result, ip, op );
+       return wrapList;
 
-        return result;
     }
 
-    public void solutionFunc(List<List<Integer>> result, ArrayList<Integer> ip, ArrayList<Integer> op){
+    public List<List<Integer>> solFunc(List<List<Integer>> wrapList, Set<List<Integer>> hset, ArrayList<Integer> ip, ArrayList<Integer> op){
         if(ip.size() == 0){
-            result.add(new ArrayList<>(op));
-            return;
+            if(!hset.contains(new ArrayList<>(op))){
+                hset.add(new ArrayList<>(op));
+                wrapList.add(new ArrayList<>(op));
+            }
+            return wrapList;
         }
 
-        ArrayList<Integer> op1 = new ArrayList<>(op);
-        ArrayList<Integer> op2 = new ArrayList<>(op);
-
-        ArrayList<Integer> ip1 = new ArrayList<>(ip);
-        ArrayList<Integer> ip2 = new ArrayList<>(ip);
+        ArrayList<Integer> ip1 = new ArrayList<Integer>(ip);
+        ArrayList<Integer> op1 = new ArrayList<Integer>(op);
 
         ip1.remove(0);
-        while(ip1.size() > 0 && ip1.get(0).equals(ip.get(0))){
-            ip1.remove(0);
-        }
-        solutionFunc(result, ip1, op1);
+        solFunc(wrapList, hset, ip1, op1);
+
+        ArrayList<Integer> ip2 = new ArrayList<Integer>(ip);
+        ArrayList<Integer> op2 = new ArrayList<Integer>(op);
 
         op2.add(ip2.get(0));
+        Collections.sort(op2);
         ip2.remove(0);
-        solutionFunc(result, ip2, op2);
 
+        solFunc(wrapList, hset, ip2, op2);
+        return wrapList;
     }
 }
