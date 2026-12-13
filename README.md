@@ -778,4 +778,8 @@ Repo for all Leetcode problems solved
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AyushSNair/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/AyushSNair/LeetCode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
