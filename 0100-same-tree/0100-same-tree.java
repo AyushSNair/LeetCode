@@ -15,37 +15,30 @@
  */
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
-
         
-        
-        ArrayList<Integer> pList = new ArrayList<>();
-        ArrayList<Integer> qList = new ArrayList<>();
-
-    
-        preOrderTraverse(p, pList);
-        preOrderTraverse(q, qList);
-
-        if (pList.size() != qList.size()) return false;
-
-        for(int i = 0; i < pList.size(); i++){
-            if(!Objects.equals(pList.get(i), qList.get(i))){
-                return false;
-            }
-        }
-        return true;
-
+        return solFunc(p,q);
     }
 
-    //preOrder traversal
-    public void preOrderTraverse(TreeNode node, ArrayList<Integer> pList){
-        if(node == null){
-            pList.add(null);
-            return;
+    public boolean solFunc(TreeNode p, TreeNode q){
+        if(p == null && q != null){
+            return false;
         }
 
-        pList.add(node.val);
-        preOrderTraverse(node.left, pList);
-        preOrderTraverse(node.right, pList);
+        if(p != null && q == null){
+            return false;
+        }
+
+        if(p == null && q == null){
+            return true;
+        }
+
+        if(p.val != q.val){
+            return false;
+        }
+
+        return solFunc(p.left, q.left) && solFunc(p.right, q.right);
+        
+
 
     }
 }
