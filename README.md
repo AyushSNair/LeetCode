@@ -787,4 +787,8 @@ Repo for all Leetcode problems solved
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/AyushSNair/LeetCode/tree/master/0022-generate-parentheses) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/AyushSNair/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
