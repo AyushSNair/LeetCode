@@ -16,22 +16,13 @@
 class Solution {
     public boolean isBalanced(TreeNode root) {
         TreeNode node = root;
-
         if(node == null){
             return true;
         }
-        int result = 0;
         int left = maxDepth(node.left);
         int right = maxDepth(node.right);
-        
-        if(left >= right){
-            result = left - right;
-        }
-        else{
-            result  = right - left;
-        }
 
-        if(result > 1){
+        if(Math.abs(left - right) > 1){
             return false;
         }
 
@@ -46,6 +37,6 @@ class Solution {
         int left = maxDepth(node.left);
         int right = maxDepth(node.right);
 
-        return 1 + Math.max(left,right);
+        return 1 + Math.max(left, right);
     }
 }
