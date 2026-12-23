@@ -15,18 +15,16 @@
  */
 class Solution {
     public int diameterOfBinaryTree(TreeNode root) {
-        if(root == null){
+        TreeNode node = root;
+        if(node == null){
             return 0;
         }
-        int left = maxDepth(root.left);
-        int right = maxDepth(root.right);
+        int left = maxDepth(node.left);
+        int right = maxDepth(node.right);
 
-        int leftDiameter = diameterOfBinaryTree(root.left);
-        int rightDiameter = diameterOfBinaryTree(root.right);
+        int result = left + right;
 
-        int diameter = Math.max((left + right), Math.max(leftDiameter, rightDiameter));
-
-        return diameter;
+        return Math.max( result, Math.max( diameterOfBinaryTree(node.left), diameterOfBinaryTree(node.right)   ) );
     }
 
     public int maxDepth(TreeNode node){
@@ -34,10 +32,9 @@ class Solution {
             return 0;
         }
 
-        int left = 1 + maxDepth(node.left);
-        int right = 1 + maxDepth(node.right);
+        int left = maxDepth(node.left);
+        int right = maxDepth(node.right);
 
-        int height = Math.max(left, right);
-        return height;
+        return 1 + Math.max(left,right);
     }
 }
