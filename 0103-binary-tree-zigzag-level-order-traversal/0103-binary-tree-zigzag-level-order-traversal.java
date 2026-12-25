@@ -15,50 +15,55 @@
  */
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
-        List<List<Integer>> wrapList = new ArrayList<>();
+        List<List<Integer>> result = new ArrayList<>();
+        Queue<TreeNode> queue = new ArrayDeque<>(); 
         TreeNode node = root;
-        zigzagFunc(wrapList, node);
-
-        return wrapList;
-    }
-
-    public List<List<Integer>> zigzagFunc(List<List<Integer>> wrapList, TreeNode node){
+        int l = 1;
         if(node == null){
-            return wrapList;
+            return result;
         }
-
-        Queue<TreeNode> queue = new LinkedList<>();
-
-        
-
         queue.offer(node);
-        int j = 1;
-        while(queue.size() != 0){
-            int levelNum = queue.size();
-            ArrayList<Integer> arrList = new ArrayList<>();
 
-            for(int i = 0; i < levelNum; i++){
-                if(queue.peek().left != null){
-                    queue.offer(queue.peek().left);
-                }
-                if(queue.peek().right != null){
-                    queue.offer(queue.peek().right);
-                }
-
-                arrList.add(queue.poll().val);
+        while(true){
+            if(queue.isEmpty()){
+                return result;
             }
 
-            if(j % 2 == 0){
+            ArrayList<TreeNode> arrList = new ArrayList<>();
+            while(!queue.isEmpty()){
+                arrList.add(queue.poll());
+            }
+
+            for(int i = 0; i < arrList.size(); i++){
+                node = arrList.get(i);
+                if(node.left != null){
+                    queue.offer(node.left);
+                }
+                
+                if(node.right != null){
+                    queue.offer(node.right);
+                }
+                
+            }
+
+            if(l % 2 == 0){
                 Collections.reverse(arrList);
-                wrapList.add(arrList);
             }
 
-            if(j % 2 != 0){
-                wrapList.add(arrList);
+            ArrayList<Integer> innerList = new ArrayList<>();
+
+            for(int i = 0; i < arrList.size(); i++){
+                innerList.add(arrList.get(i).val);
+                
             }
-            j++;
+
+            l++;
+        
+            result.add(innerList);    
         }
         
-        return wrapList;
+        
     }
+
+    
 }
