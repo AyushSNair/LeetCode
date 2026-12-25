@@ -15,11 +15,10 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-        
         if(root == null){
             return true;
         }
-        
+
         boolean flag = symmetricFunc(root.left, root.right);
 
         return flag;
@@ -29,7 +28,7 @@ class Solution {
         if(nodeLeft == null && nodeRight == null){
             return true;
         }
-        
+
         if(nodeLeft == null || nodeRight == null){
             return false;
         }
@@ -38,10 +37,6 @@ class Solution {
             return false;
         }
 
-        return symmetricFunc(nodeLeft.left, nodeRight.right) && symmetricFunc(nodeLeft.right, nodeRight.left);
-
-        
-
-        
+        return symmetricFunc( nodeLeft.left, nodeRight.right) && symmetricFunc( nodeLeft.right, nodeRight.left);
     }
 }
